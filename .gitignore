@@ -1,0 +1,10 @@
+/build
+.venv
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+raycheck.out
+# assets/
+# assets/scenes_og/
+scenes_all/
