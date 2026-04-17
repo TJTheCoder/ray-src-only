@@ -1,10 +1,11 @@
 /build
+third-party/
 .venv
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-raycheck.out
+renders/
 # assets/
 # assets/scenes_og/
 scenes_all/
